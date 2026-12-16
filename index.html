@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devin Thomas — A Monograph</title>
+<meta name="description" content="Devin Thomas: engineer, recording artist and fighting-game commentator. Uppercut Labs, Lil Gohan and Gohan FGC under one house.">
+<meta name="theme-color" content="#09090B">
+<meta property="og:title" content="Devin Thomas — A Monograph">
+<meta property="og:description" content="Software, sound and the broadcast desk. Three houses, one name.">
+<meta property="og:image" content="/assets/misc/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23C9A46C'%3EDT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter+Tight:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="preload" as="image" href="/assets/plates/nocturne-s.webp">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#preface">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Devin Thomas, home">Devin Thomas</a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#lookbook">Lookbook</a>
+    <a href="#houses">Houses</a>
+    <a href="#archive">Archive</a>
+    <a href="#commission">Commission</a>
+  </nav>
+  <div class="nav__meta mono"><span class="dot" aria-hidden="true"></span>San Antonio · <span data-clock>—</span></div>
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+</header>
+
+<div class="sheet" id="sheet" hidden>
+  <nav aria-label="Mobile">
+    <a href="#lookbook"><span class="mono">01</span>Lookbook</a>
+    <a href="#houses"><span class="mono">02</span>Houses</a>
+    <a href="#archive"><span class="mono">03</span>Archive</a>
+    <a href="#commission"><span class="mono">04</span>Commission</a>
+  </nav>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-label="Editorial plates">
+  <div class="hero__frame">
+    <div class="hero__media" aria-hidden="true">
+      <div class="hero__fallback">
+        <img data-plate="0" src="/assets/plates/nocturne-s.webp" alt="" fetchpriority="high">
+        <img data-plate="1" src="/assets/plates/resonance-s.webp" alt="" loading="lazy">
+        <img data-plate="2" src="/assets/plates/gilded-s.webp" alt="" loading="lazy">
+        <img data-plate="3" src="/assets/plates/kyoto-s.webp" alt="" loading="lazy">
+      </div>
+      <canvas id="gl"></canvas>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <div class="hero__tl">
+      <p class="mono eyebrow in" style="--d:.25s">A monograph · Vol. I · MMXXVI</p>
+      <p class="hero__lede in" style="--d:.6s">Engineer, recording artist and fighting-game commentator. Three houses (Uppercut Labs, Lil Gohan, Gohan FGC) under one name.</p>
+    </div>
+
+    <div class="hero__tr in" style="--d:.5s" aria-live="polite">
+      <span class="hero__count serif"><span data-plate-num>I</span><span class="hero__of"> / IV</span></span>
+    </div>
+
+    <h1 class="hero__title serif">
+      <span class="mask"><span class="rise" style="--d:.32s">Devin</span></span>
+      <span class="mask mask--2"><span class="rise" style="--d:.46s"><em>Thomas</em></span></span>
+    </h1>
+
+    <div class="hero__br in" style="--d:.75s">
+      <p class="hero__caption"><span class="mono" data-plate-label>Plate I — Nocturne</span><span data-plate-desc>Long exposure. The light moves; he doesn’t.</span></p>
+      <ol class="plates" role="tablist" aria-label="Choose a plate">
+        <li><button role="tab" aria-selected="true" data-go="0"><span class="mono">I</span><span class="plates__name">Nocturne</span><i class="bar"><b></b></i></button></li>
+        <li><button role="tab" aria-selected="false" data-go="1"><span class="mono">II</span><span class="plates__name">Resonance</span><i class="bar"><b></b></i></button></li>
+        <li><button role="tab" aria-selected="false" data-go="2"><span class="mono">III</span><span class="plates__name">Gilded</span><i class="bar"><b></b></i></button></li>
+        <li><button role="tab" aria-selected="false" data-go="3"><span class="mono">IV</span><span class="plates__name">Kyoto</span><i class="bar"><b></b></i></button></li>
+      </ol>
+    </div>
+  </div>
+  <div class="strip mono">
+    <span>First release · Sep 2018</span>
+    <a href="#preface" class="strip__scroll">Scroll <span aria-hidden="true">↓</span></a>
+    <span class="strip__r">Software · Sound · Broadcast</span>
+  </div>
+</section>
+
+<!-- ============ PREFACE ============ -->
+<section class="preface" id="preface">
+  <p class="mono label reveal">(I) — Preface</p>
+  <p class="preface__big serif" data-words>I make useful things. <em>And some things just because they’re cool.</em></p>
+  <div class="preface__foot reveal">
+    <p>Code that ships to a phone, a desktop and a living-room TV. Records that span seven years and sixty-eight projects. A voice on the desk when the bracket gets loud.</p>
+    <p class="mono">— Devin Thomas</p>
+  </div>
+</section>
+
+<!-- ============ LOOKBOOK ============ -->
+<section class="look" id="lookbook" aria-label="Lookbook">
+  <div class="look__sticky">
+    <div class="look__head">
+      <p class="mono label">(II) — The Lookbook</p>
+      <h2 class="serif look__title">Seven frames, <em>worn and unposed.</em></h2>
+      <p class="look__sub">Real photographs, no stylist. Scroll to walk the line forward.</p>
+    </div>
+    <div class="look__stage" id="stage">
+      <figure class="card" data-i="0"><img src="/assets/look/denim.webp" alt="Devin in a denim jacket, black cap and round glasses, against black." loading="lazy" style="object-position:50% 30%"></figure>
+      <figure class="card" data-i="1"><img src="/assets/look/veil.webp" alt="Devin masked in a red, white and blue camouflage hood and dark lenses." loading="lazy" style="object-position:45% 40%"></figure>
+      <figure class="card" data-i="2"><img src="/assets/look/dotonbori.webp" alt="Devin at night under the Dotonbori sign in Osaka." loading="lazy" style="object-position:50% 50%"></figure>
+      <figure class="card" data-i="3"><img src="/assets/look/courtyard.webp" alt="Devin standing in a Japanese courtyard in a black bomber and light denim." loading="lazy" style="object-position:50% 50%"></figure>
+      <figure class="card" data-i="4"><img src="/assets/look/after-hours.webp" alt="Devin at night with a chain and a black tee." loading="lazy" style="object-position:30% 40%"></figure>
+      <figure class="card" data-i="5"><img src="/assets/look/the-desk.webp" alt="Devin on the commentary desk wearing headphones." loading="lazy" style="object-position:50% 45%"></figure>
+      <figure class="card" data-i="6"><img src="/assets/look/amber.webp" alt="Devin in a cap and glasses inside amber light trails." loading="lazy" style="object-position:45% 40%"></figure>
+    </div>
+    <div class="look__rail">
+      <div class="look__num"><span class="mono">Look</span><span class="roll serif" aria-hidden="true"><span class="roll__col" id="roll"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></span></span></div>
+      <p class="look__cap" id="lookcap" aria-live="polite">Denim, black cap</p>
+      <div class="look__track" aria-hidden="true"><b id="looktrack"></b></div>
+    </div>
+    <div class="ring" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============ HOUSES ============ -->
+<section class="houses" id="houses">
+  <header class="houses__head">
+    <p class="mono label reveal">(III) — The Houses</p>
+    <h2 class="serif houses__title reveal">One name. <em>Three houses.</em></h2>
+  </header>
+
+  <!-- House I -->
+  <article class="house house--labs" aria-labelledby="h-labs">
+    <div class="house__meta reveal">
+      <p class="mono">Maison I</p>
+      <h3 id="h-labs" class="serif">Uppercut Labs</h3>
+      <p class="house__kind mono">Engineering &amp; Craft</p>
+    </div>
+    <div class="house__body">
+      <div class="figure reveal">
+        <span class="figure__n serif" data-count="353">353</span>
+        <span class="mono">Repositories on GitHub</span>
+      </div>
+      <p class="house__lede reveal">Built the way a watchmaker builds a movement: small parts, finished by hand, until the whole thing keeps time.</p>
+      <ol class="calibres">
+        <li class="reveal"><span class="mono">Cal. 01</span><span class="cal__name serif">Guilty Gear X Plus</span><span class="cal__desc">Matching decompilation. 3,615 of 3,615 functions, byte-identical to the original PS2 discs.</span><a class="cal__go" href="https://github.com/devin-thomas/guilty-gear-x-plus" target="_blank" rel="noopener" aria-label="Guilty Gear X Plus on GitHub">↗</a></li>
+        <li class="reveal"><span class="mono">Cal. 02</span><span class="cal__name serif">VidChopper</span><span class="cal__desc">C++20 and Qt. Long videos, cut into validated chapter clips through FFmpeg.</span><a class="cal__go" href="https://vidchopper.app" target="_blank" rel="noopener" aria-label="VidChopper">↗</a></li>
+        <li class="reveal"><span class="mono">Cal. 03</span><span class="cal__name serif">Perfect Playlist</span><span class="cal__desc">Deterministic Spotify playlists from exact track URIs, as a CLI, a package and an agent skill.</span><a class="cal__go" href="https://perfectplaylist.dev" target="_blank" rel="noopener" aria-label="Perfect Playlist">↗</a></li>
+        <li class="reveal"><span class="mono">Cal. 04</span><span class="cal__name serif">Resample Studio</span><span class="cal__desc">Tape-style pitch and speed, from a browser deck to native Apple and Android builds.</span><span class="cal__go cal__go--off" aria-hidden="true">·</span></li>
+        <li class="reveal"><span class="mono">Cal. 05</span><span class="cal__name serif">EditBay</span><span class="cal__desc">Agent skills and an MCP server for editing and making video with Claude Code or Codex.</span><a class="cal__go" href="https://github.com/devin-thomas/editbay" target="_blank" rel="noopener" aria-label="EditBay on GitHub">↗</a></li>
+        <li class="reveal"><span class="mono">Cal. 06</span><span class="cal__name serif">Starter Pack</span><span class="cal__desc">The free starter pack for agentic development: tools, prompts and first builds.</span><a class="cal__go" href="https://starter.uppercut-labs.com" target="_blank" rel="noopener" aria-label="Starter Pack">↗</a></li>
+        <li class="reveal"><span class="mono">Cal. 07</span><span class="cal__name serif">Onboarding &amp; Workshops</span><span class="cal__desc">1:1 AI coding onboarding, tutoring and team workshops, taught on screen share.</span><a class="cal__go" href="https://uppercut-labs.com" target="_blank" rel="noopener" aria-label="Uppercut Labs">↗</a></li>
+      </ol>
+      <a class="btn btn--ghost reveal" href="https://github.com/devin-thomas" target="_blank" rel="noopener"><span>The workshop on GitHub</span><i aria-hidden="true">↗</i></a>
+    </div>
+  </article>
+
+  <!-- House II -->
+  <article class="house house--sound" id="archive" aria-labelledby="h-sound">
+    <div class="house__meta reveal">
+      <p class="mono">Maison II</p>
+      <h3 id="h-sound" class="serif">Lil Gohan</h3>
+      <p class="house__kind mono">The Sound Archive</p>
+    </div>
+    <div class="house__body">
+      <blockquote class="quote serif reveal">“My R&amp;B, <em>across every era.</em>”</blockquote>
+      <dl class="stats reveal">
+        <div><dt class="mono">Songs</dt><dd class="serif" data-count="663">663</dd></div>
+        <div><dt class="mono">Projects</dt><dd class="serif" data-count="68">68</dd></div>
+        <div><dt class="mono">Producers</dt><dd class="serif" data-count="338">338</dd></div>
+        <div><dt class="mono">Years</dt><dd class="serif">2018<span class="dash">–</span>25</dd></div>
+      </dl>
+      <p class="house__lede reveal">From <em>masenko</em> in September 2018 to <em>Gasoline!</em> in April 2025. Time Chamber I–III, the planetary series from Mercury to Neptune, kept whole in a self-owned archive with a 24/7 radio station and native apps for iPhone, iPad, Mac, TV and Android.</p>
+    </div>
+    <div class="covers reveal" aria-label="Selected album covers">
+      <ul class="covers__row">
+        <li><img src="/assets/covers/we-are-all-eclipsed.webp" alt="We Are All Eclipsed cover" loading="lazy"><span class="mono">We Are All Eclipsed · 2022</span></li>
+        <li><img src="/assets/covers/sheets-4.webp" alt="Sheets 4 cover" loading="lazy"><span class="mono">Sheets 4 · 2022</span></li>
+        <li><img src="/assets/covers/seraph.webp" alt="Seraph cover" loading="lazy"><span class="mono">Seraph · 2022</span></li>
+        <li><img src="/assets/covers/potara.webp" alt="Potara cover" loading="lazy"><span class="mono">Potara · 2023</span></li>
+        <li><img src="/assets/covers/dragon-rush-4.webp" alt="Dragon Rush 4 cover" loading="lazy"><span class="mono">Dragon Rush 4 · 2024</span></li>
+        <li><img src="/assets/covers/wasteland.webp" alt="Wasteland cover" loading="lazy"><span class="mono">Wasteland · 2022</span></li>
+        <li><img src="/assets/covers/jupiter.webp" alt="Jupiter cover" loading="lazy"><span class="mono">Jupiter · 2019</span></li>
+        <li><img src="/assets/covers/inspired-to-say.webp" alt="Inspired to Say cover" loading="lazy"><span class="mono">Inspired to Say · 2020</span></li>
+        <li><img src="/assets/covers/sheets-2.webp" alt="Sheets 2 cover" loading="lazy"><span class="mono">Sheets 2 · 2022</span></li>
+        <li><img src="/assets/covers/jet-uppercut.webp" alt="jet uppercut cover" loading="lazy"><span class="mono">jet uppercut · 2018</span></li>
+        <li><img src="/assets/covers/ki-blast.webp" alt="Ki Blast cover" loading="lazy"><span class="mono">Ki Blast · 2020</span></li>
+        <li><img src="/assets/covers/it-takes-time.webp" alt="It Takes Time cover" loading="lazy"><span class="mono">It Takes Time · 2022</span></li>
+      </ul>
+    </div>
+    <div class="house__cta reveal"><a class="btn btn--ghost" href="https://lilgohan.com" target="_blank" rel="noopener"><span>Enter the archive</span><i aria-hidden="true">↗</i></a></div>
+  </article>
+
+  <!-- House III -->
+  <article class="house house--desk" aria-labelledby="h-desk">
+    <div class="house__meta reveal">
+      <p class="mono">Maison III</p>
+      <h3 id="h-desk" class="serif">Gohan FGC</h3>
+      <p class="house__kind mono">The Broadcast Desk</p>
+    </div>
+    <div class="desk">
+      <figure class="desk__photo reveal">
+        <img src="/assets/misc/desk.webp" alt="Devin at the commentary desk with headphones on." loading="lazy">
+        <figcaption class="mono">On the desk · headphones on</figcaption>
+      </figure>
+      <div class="desk__text">
+        <div class="figure reveal"><span class="figure__n serif">15+</span><span class="mono">Tournaments called</span></div>
+        <p class="house__lede reveal">Commentary for 2XKO and MARVEL Tōkon. The voice on the desk when the bracket gets loud.</p>
+        <ul class="events">
+          <li class="reveal"><span class="serif">Lone Star Combat</span></li>
+          <li class="reveal"><span class="serif">Sakura Shrine</span></li>
+          <li class="reveal"><span class="serif">ONi Arena</span></li>
+          <li class="reveal"><span class="serif">River City Rushdown</span></li>
+        </ul>
+        <div class="desk__ctas reveal">
+          <a class="btn btn--ghost" href="https://fgc.lilgohan.com" target="_blank" rel="noopener"><span>The commentary reel</span><i aria-hidden="true">↗</i></a>
+          <a class="link mono" href="https://x.com/Gohan__FGC" target="_blank" rel="noopener">@Gohan__FGC</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ COMMISSION ============ -->
+<section class="commission" id="commission">
+  <p class="mono label reveal">(IV) — Commission</p>
+  <h2 class="serif commission__title reveal">Let’s make<br><em>something.</em></h2>
+  <p class="commission__sub reveal">You don’t need a perfect brief. Tell me what you’re trying to make, who it’s for, or what keeps getting in the way.</p>
+  <div class="commission__ctas reveal">
+    <a class="btn btn--solid" href="https://uppercut-labs.com" target="_blank" rel="noopener"><span>Start with Uppercut Labs</span><i aria-hidden="true">↗</i></a>
+    <a class="btn btn--line" href="mailto:gohan@uppercut-labs.com?subject=Commentary%20Inquiry"><span>Book the desk</span><i aria-hidden="true">→</i></a>
+  </div>
+  <footer class="colophon">
+    <div><p class="mono">Houses</p><a href="https://uppercut-labs.com" target="_blank" rel="noopener">Uppercut Labs</a><a href="https://lilgohan.com" target="_blank" rel="noopener">Lil Gohan</a><a href="https://fgc.lilgohan.com" target="_blank" rel="noopener">Gohan FGC</a></div>
+    <div><p class="mono">Elsewhere</p><a href="https://github.com/devin-thomas" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/Gohan__FGC" target="_blank" rel="noopener">X · @Gohan__FGC</a></div>
+    <div><p class="mono">Colophon</p><p>Photographs: Devin’s own. Type: Cormorant Garamond, Inter Tight, IBM Plex Mono.</p></div>
+    <div class="colophon__sig"><p class="serif">Devin Thomas</p><p class="mono">San Antonio · <span data-clock>—</span> · © MMXXVI</p></div>
+  </footer>
+</section>
+</main>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
